@@ -109,7 +109,7 @@ export default function App() {
         ) : (
           <p className="yes-text">
             You just made my heart smile in ways words can’t explain.  
-            Thank you for choosing me, Abby.  
+            Thank you for choosing me, Kimberly.  
             <br /><br />
             Yesterday,today, tomorrow, and always 💞
           </p>
@@ -133,7 +133,7 @@ function PhotoGallery() {
     { src: "/photos/photo3.jpg", caption: "Together forever" },
     { src: "/photos/photo4.jpg", caption: "Jack and jill" },
     { src: "/photos/photo5.jpg", caption: "Very cute " },
-    { src: "/photos/photo6.jpg", caption: "My other fav one" },
+    { src: "/photos/photo6.jpg", caption: "African Cinderella" },
     
   ];
 
